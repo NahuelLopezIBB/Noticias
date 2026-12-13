@@ -1,9 +1,4 @@
 {
-  "2026-11-28": {
-    "title": "Noticias del día — sábado 28 de noviembre de 2026",
-    "summary": "Secciones: Argentina: política y economía · Geopolítica y conflictos · Ciencia y tecnología · Sector nuclear",
-    "updated": "2026-11-28T08:54:55-03:00"
-  },
   "2026-11-29": {
     "title": "Noticias del día — domingo 29 de noviembre de 2026",
     "summary": "Secciones: Argentina: política y economía · Geopolítica y conflictos · Ciencia y tecnología · Sector nuclear",
@@ -73,5 +68,10 @@
     "title": "Noticias del día — sábado 12 de diciembre de 2026",
     "summary": "Secciones: Argentina: política y economía · Geopolítica y conflictos · Ciencia y tecnología · Sector nuclear",
     "updated": "2026-12-12T08:49:52-03:00"
+  },
+  "2026-12-13": {
+    "title": "Noticias del día — domingo 13 de diciembre de 2026",
+    "summary": "Secciones: Argentina: política y economía · Geopolítica y conflictos · Ciencia y tecnología · Sector nuclear",
+    "updated": "2026-12-13T08:48:38-03:00"
   }
 }
