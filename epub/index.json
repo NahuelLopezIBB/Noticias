@@ -1,9 +1,4 @@
 {
-  "2026-11-30": {
-    "title": "Noticias del día — lunes 30 de noviembre de 2026",
-    "summary": "Secciones: Argentina: política y economía · Geopolítica y conflictos · Ciencia y tecnología · Sector nuclear",
-    "updated": "2026-11-30T08:56:06-03:00"
-  },
   "2026-12-01": {
     "title": "Noticias del día — martes 1 de diciembre de 2026",
     "summary": "Secciones: Argentina: política y economía · Geopolítica y conflictos · Ciencia y tecnología · Sector nuclear",
@@ -73,5 +68,10 @@
     "title": "Noticias del día — lunes 14 de diciembre de 2026",
     "summary": "Secciones: Argentina: política y economía · Geopolítica y conflictos · Ciencia y tecnología · Sector nuclear",
     "updated": "2026-12-14T12:14:25-03:00"
+  },
+  "2026-12-15": {
+    "title": "Noticias del día — martes 15 de diciembre de 2026",
+    "summary": "Secciones: Argentina: política y economía · Geopolítica y conflictos · Ciencia y tecnología · Sector nuclear",
+    "updated": "2026-12-15T08:54:16-03:00"
   }
 }
