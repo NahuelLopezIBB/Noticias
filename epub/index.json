@@ -1,9 +1,4 @@
 {
-  "2026-12-03": {
-    "title": "Noticias del día — jueves 3 de diciembre de 2026",
-    "summary": "Secciones: Argentina: política y economía · Geopolítica y conflictos · Ciencia y tecnología · Sector nuclear",
-    "updated": "2026-12-03T08:55:04-03:00"
-  },
   "2026-12-04": {
     "title": "Noticias del día — viernes 4 de diciembre de 2026",
     "summary": "Secciones: Argentina: política y economía · Geopolítica y conflictos · Ciencia y tecnología · Sector nuclear",
@@ -73,5 +68,10 @@
     "title": "Noticias del día — jueves 17 de diciembre de 2026",
     "summary": "Secciones: Argentina: política y economía · Geopolítica y conflictos · Ciencia y tecnología · Sector nuclear",
     "updated": "2026-12-17T08:52:01-03:00"
+  },
+  "2026-12-18": {
+    "title": "Noticias del día — viernes 18 de diciembre de 2026",
+    "summary": "Secciones: Argentina: política y economía · Geopolítica y conflictos · Ciencia y tecnología · Sector nuclear",
+    "updated": "2026-12-18T08:51:38-03:00"
   }
 }
