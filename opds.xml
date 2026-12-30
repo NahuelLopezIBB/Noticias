@@ -2,10 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/terms/" xmlns:opds="http://opds-spec.org/2010/catalog">
   <id>urn:noticias:catalogo</id>
   <title>Noticias del día</title>
-  <updated>2026-12-30T08:56:07-03:00</updated>
+  <updated>2026-12-30T15:53:40-03:00</updated>
   <author><name>Resumen diario (Claude)</name></author>
   <link rel="self" href="https://nahuellopezibb.github.io/Noticias/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://nahuellopezibb.github.io/Noticias/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <entry>
+    <title>Informe especial: Argentina y sus vecinos, trece episodios bajo la lupa — miércoles 30 de diciembre de 2026</title>
+    <id>urn:noticias:2026-12-30-argentina-y-vecinos</id>
+    <updated>2026-12-30T15:53:40-03:00</updated>
+    <author><name>Resumen diario (Claude)</name></author>
+    <dc:language>es</dc:language>
+    <summary>Secciones: Resumen: qué se sostiene y qué no · Independencia y guerras tempranas (1817-1839) · Dos guerras simultáneas (1864-1870) · La frontera de los Andes (1879-1892) · El canal Beagle (1958-1984) · Malvinas y el Cenepa (1982-1995) · Cómo leer la lista completa</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://nahuellopezibb.github.io/Noticias/epub/2026-12-30-argentina-y-vecinos.epub" type="application/epub+zip"/>
+  </entry>
   <entry>
     <title>Noticias del día — miércoles 30 de diciembre de 2026</title>
     <id>urn:noticias:2026-12-30</id>
