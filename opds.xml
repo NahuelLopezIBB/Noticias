@@ -2,10 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/terms/" xmlns:opds="http://opds-spec.org/2010/catalog">
   <id>urn:noticias:catalogo</id>
   <title>Noticias del día</title>
-  <updated>2027-01-01T08:51:45-03:00</updated>
+  <updated>2027-01-02T08:51:47-03:00</updated>
   <author><name>Resumen diario (Claude)</name></author>
   <link rel="self" href="https://nahuellopezibb.github.io/Noticias/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://nahuellopezibb.github.io/Noticias/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <entry>
+    <title>Noticias del día — sábado 2 de enero de 2027</title>
+    <id>urn:noticias:2027-01-02</id>
+    <updated>2027-01-02T08:51:47-03:00</updated>
+    <author><name>Resumen diario (Claude)</name></author>
+    <dc:language>es</dc:language>
+    <summary>Secciones: Argentina: política y economía · Geopolítica y conflictos · Ciencia y tecnología · Sector nuclear</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://nahuellopezibb.github.io/Noticias/epub/2027-01-02.epub" type="application/epub+zip"/>
+  </entry>
   <entry>
     <title>Noticias del día — viernes 1 de enero de 2027</title>
     <id>urn:noticias:2027-01-01</id>
@@ -140,14 +149,5 @@
     <dc:language>es</dc:language>
     <summary>Secciones: Argentina: política y economía · Geopolítica y conflictos · Ciencia y tecnología · Sector nuclear</summary>
     <link rel="http://opds-spec.org/acquisition" href="https://nahuellopezibb.github.io/Noticias/epub/2026-12-19.epub" type="application/epub+zip"/>
-  </entry>
-  <entry>
-    <title>Noticias del día — viernes 18 de diciembre de 2026</title>
-    <id>urn:noticias:2026-12-18</id>
-    <updated>2026-12-18T08:51:38-03:00</updated>
-    <author><name>Resumen diario (Claude)</name></author>
-    <dc:language>es</dc:language>
-    <summary>Secciones: Argentina: política y economía · Geopolítica y conflictos · Ciencia y tecnología · Sector nuclear</summary>
-    <link rel="http://opds-spec.org/acquisition" href="https://nahuellopezibb.github.io/Noticias/epub/2026-12-18.epub" type="application/epub+zip"/>
   </entry>
 </feed>
